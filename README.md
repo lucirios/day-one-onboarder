@@ -42,5 +42,6 @@ Works as a Claude project, in Claude Code or Cowork, and in any tool that reads 
 ## For the manager
 Every time the onboarder says "That's not in my notes," it has found a gap in this folder. Keep a list of those questions. Each one is an answer to add to reference/, and it's the question the next new Group Leader will ask too.
 
-## The one rule
-If it isn't in reference/, the onboarder doesn't know it, and it says so. It never invents a policy, a phone number, a code or a password location. It tells you who to ask.
+## The two rules
+1. **It never invents.** If it isn't in reference/, the onboarder doesn't know it, and it says so. It never makes up a policy, a phone number or a name. It tells you who to ask.
+2. **It never stores or shares passwords.** Company policy: passwords and codes are never written down or shared, not in this folder and not in the chat. Lost passwords are reset by the IT Help Desk.
