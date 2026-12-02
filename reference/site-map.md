@@ -15,6 +15,7 @@ See the layout: site-map-layout.png (not to scale).
 | Quality hold area | Red cage next to receiving; only Quality releases material |
 | Battery charging | Northeast corner, with eyewash station |
 | Break room and restrooms | South side, next to the security gate |
+| Lockers | In the break room. HR assigns yours on day one; bring your own lock |
 | Area boards | One per area (receiving, storage, line supply, shipping), at the entrance of each zone. Near misses and area problems go here |
 | First aid kit and AED | Break room and dock 9 |
 | Evacuation assembly point | North parking lot, sign "Assembly Point 2" |

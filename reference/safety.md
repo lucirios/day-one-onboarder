@@ -5,7 +5,9 @@ Safety is absolute. It comes before output, before the truck, before everything.
 | Topic | Rule |
 |---|---|
 | Phone while walking | Never walk while using your phone. Zero tolerance: immediate termination. |
-| Required PPE | Safety shoes, hi-vis vest and safety glasses everywhere in the warehouse |
+| Required PPE | Safety shoes, hi-vis vest and safety glasses everywhere in the warehouse. The company provides the vest and the glasses |
+| Dress | Long pants, no loose jewelry, long hair tied back |
+| Safety shoes | Reimbursed up to $150 a year: give the receipt to Renee Patterson (HR) |
 | Pedestrian walkways | Green lines. Never walk in the forklift lanes (yellow) |
 | Forklifts | The new Group Leader does not drive until certified by Marcus Bell (EHS) |
 | Injury | 1) If serious, call 911. For anything medical, the plant nurse. 2) Internal emergency: extension 5555 or radio channel 9. 3) Don't move the person. 4) Tell Daniel Kowalski and Marcus Bell. 5) Incident report before the end of the shift |

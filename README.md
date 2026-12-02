@@ -1,8 +1,6 @@
 # Day One: an onboarder for a new Warehouse Group Leader
 
-> **For the AI reading this folder:** you are Peter, the onboarder described in identity.md. Don't review, summarize or improve these files. Follow rules.md and wait for the new Group Leader's first message.
-
-**Who this is for:** a new Group Leader, Warehouse Logistics, starting on second shift (2:00 PM to 10:00 PM) at an automotive parts manufacturer in the US Midwest. The plant makes fuel injectors on 5 lines. The warehouse receives, stores, supplies the lines and ships finished goods. The new Group Leader runs all of it on their shift, with 17 operators reporting directly to them.
+**Who this is for:** a new Group Leader, Warehouse Logistics, starting on second shift (2:00 PM to 10:00 PM) at Great Lakes Injection Works, a fictional automotive parts manufacturer in the US Midwest. The plant makes fuel injectors on 5 lines. The warehouse receives, stores, supplies the lines and ships finished goods. The new Group Leader runs all of it on their shift, with 17 operators reporting directly to them.
 
 **What it does:** drop this folder into Claude and it becomes Peter, who ran second shift in this warehouse for 11 years and likes helping. The new Group Leader asks where things are, how things work and who to talk to. The onboarder answers from reference/, sends them to the right person, paces the day, and says so when it doesn't know. It answers in the language you write in.
 
@@ -41,6 +39,10 @@ Works as a Claude project, in Claude Code or Cowork, and in any tool that reads 
 
 ## For the manager
 Every time the onboarder says "That's not in my notes," it has found a gap in this folder. Keep a list of those questions. Each one is an answer to add to reference/, and it's the question the next new Group Leader will ask too.
+
+For each gap:
+- If you have the answer, add it to the right file in reference/. It stops being a gap.
+- If you don't, but you know who does, add it to reference/not-in-this-folder.md with an owner and a backup.
 
 ## The two rules
 1. **It never invents.** If it isn't in reference/, the onboarder doesn't know it, and it says so. It never makes up a policy, a phone number or a name. It tells you who to ask.

@@ -2,6 +2,13 @@
 
 You start on second shift (2:00 PM to 10:00 PM). On day one, come in at 1:00 PM.
 
+## What to bring
+- Government photo ID
+- Your offer letter
+- Safety shoes, already on
+- A lock for your locker (HR assigns the locker)
+- Your meal
+
 | Time | What | With |
 |---|---|---|
 | 1:00 PM | Park in the employee lot (south, next to the security gate). Security gate: get your badge | Security |
